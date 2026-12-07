@@ -1,0 +1,18 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Python / Node artifacts inside skills
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+
+# Secrets / Environment
+.env
+.env.*
+*.pem
+*.key
