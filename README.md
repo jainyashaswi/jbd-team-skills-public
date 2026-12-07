@@ -4,6 +4,16 @@ A curated public collection of **76 Antigravity skills** covering engineering wo
 
 > **Note:** Internal JBD skills (`yj-*`, `jbd-*`, `google-maps-scraper`) and personal trading skills (`nse-*`, `trader-*`) are excluded from this public repository.
 
+IMP once to check 1st
+#**brainstorming** use before any development just to fine tune the plan
+#**grill-me** AG will ask you question to understand the requirement better
+#**using-superpowers** this is very popular skill on the GitHub, it improved the code and design
+#**product-ux-review** Review any page or feature agains market leader made by me
+#**ui-ux-engineering** 
+#**prompt-maker** Use it with every instruction, it improve the prompt 1st
+#**ui-ux-pro-max** very popular to improve UI & UX
+#**executing-plans**
+#**test-driven-development**
 ---
 
 ## How to Use This Repo
